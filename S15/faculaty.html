@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Timetable</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 20px;
+        }
+
+        h1, h2 {
+            text-align: center;
+        }
+
+        .form {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 25px;
+        }
+
+        select, button {
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+        th, td {
+            border: 1px solid #aaa;
+            padding: 12px 5px;
+        }
+
+        td {
+            height: 35px;
+        }
+
+        .course {
+            text-align: left;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Faculty Timetable</h1>
+
+    <form class="form">
+
+        <select name="year">
+            <option>Select Academic year</option>
+            <option>2026-2027</option>
+            <option>2025-2026</option>
+        </select>
+
+        <select name="semester">
+            <option>Select Semesterid</option>
+            <option>Even Sem</option>
+            <option>Odd Sem</option>
+        </select>
+
+        <button type="button" onclick="alert('Searching Timetable')">
+            Search
+        </button>
+
+        <button type="reset">Reset</button>
+
+    </form>
+
+    <h2>Academic Timetable</h2>
+
+    <h4>Showing 1-5 of 5 items</h4>
+
+    <table>
+
+        <tr>
+            <th>Days</th>
+            <th>1</th>
+            <th>2</th>
+            <th>3</th>
+            <th>4</th>
+            <th>5</th>
+            <th>6</th>
+            <th>7</th>
+            <th>8</th>
+            <th>9</th>
+            <th>10</th>
+        </tr>
+
+        <tr>
+            <td>Monday</td>
+            <td>-</td>
+            <td>-</td>
+            <td class="course">26SC1204E-L-S15<br>MA-RoomNo-C009</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+
+        <tr>
+            <td>Tuesday</td>
+            <td>-</td>
+            <td>-</td>
+            <td class="course">26SC1204E-L-S15<br>MA-RoomNo-C009</td>
+            <td class="course">26SC1204E-L-S15<br>MA-RoomNo-C009</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+
+        <tr>
+            <td>Thursday</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td class="course">26SC1204E-P-S15A<br>RoomNo-F607</td>
+            <td class="course">26SC1204E-P-S15A<br>RoomNo-F607</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+
+        <tr>
+            <td>Friday</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td class="course">26SC1204E-P-S15A<br>RoomNo-F406</td>
+            <td class="course">26SC1204E-P-S15A<br>RoomNo-F406</td>
+        </tr>
+
+        <tr>
+            <td>Saturday</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td class="course">26SC1204E-P-S15A<br>RoomNo-F107</td>
+            <td class="course">26SC1204E-P-S15A<br>RoomNo-F107</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+
+    </table>
+
+</body>
+</html>

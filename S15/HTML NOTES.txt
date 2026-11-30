@@ -1,0 +1,57 @@
+1.Html is a web development programming used to create static websites 
+ex: youtube, kluerp, cricbuzz
+2.The structure of html program 
+  1 html programming is collection of different tags
+  2.every tag must maintain open and closed tags
+     ex: <html>....open tag 
+         <html>....this is the closed tag
+         ------------------------------------
+         <head>
+         </head>
+         ------------------------------------
+Structure of html program:
+   <!Doctype>
+   <html>
+   <title>
+   </title>
+   <body>
+   -------------------
+   ----------------------
+   ------------------------
+   </body>
+   </html>
+   ----------------------------
+Various tags used in web development or web Design:
+------------------------------------
+Heading Tags:
+ <h1></h1>
+ <h2></h2>
+ <h3></h3>
+ <h4></h4>
+ <h5></h5>
+ <h6></h6>
+
+ <h1>Full stack web development</h1>
+ <h3>Sub heading</h3>
+ -----------------------------------
+my name is ramsai I am from cse1 dept
+
+<p>my name is ramsai I am from cse1 dept</p>
+<br>...break tag or self ended tag
+<hr> 
+------------------------------------
+example)
+
+write an html program to display an employee table with the following details 
+embid
+empname
+empsalary
+empimage
+edit
+delete
+
+sol)
+
+<table>
+
+
